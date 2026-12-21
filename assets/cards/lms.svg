@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-label="Institute LMS">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F172A"/><stop offset="1" stop-color="#17153A"/></linearGradient>
+<style>.f{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}.t{font:700 22px 'Segoe UI',Inter,Arial,sans-serif;fill:#F8FAFC}.d{font:400 15px 'Segoe UI',Inter,Arial,sans-serif;fill:#A9B4C6}.p{font:600 12.5px 'Segoe UI',Inter,Arial,sans-serif}.a{font:600 13px 'Segoe UI',Inter,Arial,sans-serif;fill:#64748B}</style></defs>
+<rect x="1" y="1" width="438" height="218" rx="16" fill="url(#g)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+<rect x="1" y="1" width="6" height="218" rx="3" fill="#22D3EE"/>
+<circle cx="40" cy="44" r="12" fill="#22D3EE" fill-opacity="0.18"/><circle cx="40" cy="44" r="5" fill="#22D3EE"/>
+<text x="62" y="52" class="t">Institute LMS</text>
+<text x="412" y="50" text-anchor="end" class="a">↗</text>
+<text x="28" y="92" class="d">Learning management system with role</text><text x="28" y="114" class="d">dashboards, courses, quizzes, attendance,</text><text x="28" y="136" class="d">payments &amp; certificates.</text>
+<rect x="28" y="168" width="58" height="26" rx="13" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.55"/><text x="57.0" y="186" text-anchor="middle" class="p" fill="#22D3EE">React</text><rect x="94" y="168" width="58" height="26" rx="13" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.55"/><text x="123.0" y="186" text-anchor="middle" class="p" fill="#22D3EE">Redux</text><rect x="160" y="168" width="50" height="26" rx="13" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.55"/><text x="185.0" y="186" text-anchor="middle" class="p" fill="#22D3EE">Node</text><rect x="218" y="168" width="74" height="26" rx="13" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.55"/><text x="255.0" y="186" text-anchor="middle" class="p" fill="#22D3EE">MongoDB</text>
+</svg>

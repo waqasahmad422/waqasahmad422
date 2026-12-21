@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Waqas Ahmad Shah – Full Stack Developer</title>
+  <desc id="d">MERN Stack and PHP/Laravel developer from Pakistan</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#121A3A"/>
+      <stop offset="1" stop-color="#1B1145"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.85" cy="0.2" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.1" cy="1" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="r"><rect width="1200" height="320" rx="18"/></clipPath>
+    <style>
+      .f{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+      .mono{font-family:'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace}
+      .hi{fill:#94A3B8;font-size:20px;letter-spacing:4px}
+      .name{fill:#F8FAFC;font-size:54px;font-weight:800}
+      .chip text{fill:#E2E8F0;font-size:15px;font-weight:600}
+      .role{font-size:24px;font-weight:600;fill:url(#accent);opacity:0}
+      .r1{animation:cyc 12s infinite 0s}
+      .r2{animation:cyc 12s infinite 3s}
+      .r3{animation:cyc 12s infinite 6s}
+      .r4{animation:cyc 12s infinite 9s}
+      @keyframes cyc{0%{opacity:0;transform:translateY(8px)}4%,21%{opacity:1;transform:translateY(0)}25%,100%{opacity:0;transform:translateY(-8px)}}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .float{animation:fl 6s ease-in-out infinite}
+      @keyframes fl{50%{transform:translateY(-6px)}}
+      @media (prefers-reduced-motion: reduce){.r2,.r3,.r4{display:none}.r1{animation:none;opacity:1}.float,.cursor{animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow1)"/>
+    <rect width="1200" height="320" fill="url(#glow2)"/>
+    <rect y="314" width="1200" height="6" fill="url(#accent)"/>
+  </g>
+
+  <text x="64" y="92" class="f hi">HELLO, I'M</text>
+  <text x="62" y="152" class="f name">Waqas Ahmad Shah</text>
+
+  <g transform="translate(64 196)">
+    <text class="f role r1">Full Stack Web Developer</text>
+    <text class="f role r2">MERN Stack Engineer</text>
+    <text class="f role r3">PHP &amp; Laravel Developer</text>
+    <text class="f role r4">Building AI-powered web apps</text>
+  </g>
+
+  <g class="chip f" transform="translate(64 232)">
+    <rect width="96" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.07" stroke="#22D3EE" stroke-opacity="0.5"/>
+    <text x="48" y="22" text-anchor="middle">React</text>
+    <rect x="108" width="104" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.07" stroke="#22D3EE" stroke-opacity="0.5"/>
+    <text x="160" y="22" text-anchor="middle">Node.js</text>
+    <rect x="224" width="120" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.07" stroke="#22D3EE" stroke-opacity="0.5"/>
+    <text x="284" y="22" text-anchor="middle">MongoDB</text>
+    <rect x="356" width="96" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.07" stroke="#A78BFA" stroke-opacity="0.6"/>
+    <text x="404" y="22" text-anchor="middle">Laravel</text>
+    <rect x="464" width="84" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.07" stroke="#A78BFA" stroke-opacity="0.6"/>
+    <text x="506" y="22" text-anchor="middle">MySQL</text>
+    <rect x="560" width="104" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.07" stroke="#A78BFA" stroke-opacity="0.6"/>
+    <text x="612" y="22" text-anchor="middle">Next.js</text>
+  </g>
+
+  <!-- code window -->
+  <g class="float">
+    <g transform="translate(790 58)">
+      <rect width="350" height="206" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <circle cx="22" cy="20" r="6" fill="#FF5F57"/>
+      <circle cx="42" cy="20" r="6" fill="#FEBC2E"/>
+      <circle cx="62" cy="20" r="6" fill="#28C840"/>
+      <text x="200" y="25" class="mono" fill="#64748B" font-size="13" text-anchor="middle">developer.js</text>
+      <line x1="0" y1="38" x2="350" y2="38" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <g class="mono" font-size="15">
+        <text x="20" y="66"><tspan fill="#C084FC">const</tspan><tspan fill="#E2E8F0"> waqas = {</tspan></text>
+        <text x="40" y="92"><tspan fill="#7DD3FC">role</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#86EFAC">"Full Stack"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+        <text x="40" y="118"><tspan fill="#7DD3FC">stack</tspan><tspan fill="#E2E8F0">: [</tspan><tspan fill="#86EFAC">"MERN"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#86EFAC">"PHP"</tspan><tspan fill="#E2E8F0">],</tspan></text>
+        <text x="40" y="144"><tspan fill="#7DD3FC">location</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#86EFAC">"Pakistan"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+        <text x="40" y="170"><tspan fill="#7DD3FC">available</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#FCA5A5">true</tspan></text>
+        <text x="20" y="194"><tspan fill="#E2E8F0">};</tspan><tspan class="cursor" fill="#22D3EE"> ▍</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>

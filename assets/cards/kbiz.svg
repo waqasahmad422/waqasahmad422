@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-label="Kbiz Business Site">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F172A"/><stop offset="1" stop-color="#17153A"/></linearGradient>
+<style>.f{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}.t{font:700 22px 'Segoe UI',Inter,Arial,sans-serif;fill:#F8FAFC}.d{font:400 15px 'Segoe UI',Inter,Arial,sans-serif;fill:#A9B4C6}.p{font:600 12.5px 'Segoe UI',Inter,Arial,sans-serif}.a{font:600 13px 'Segoe UI',Inter,Arial,sans-serif;fill:#64748B}</style></defs>
+<rect x="1" y="1" width="438" height="218" rx="16" fill="url(#g)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+<rect x="1" y="1" width="6" height="218" rx="3" fill="#FBBF24"/>
+<circle cx="40" cy="44" r="12" fill="#FBBF24" fill-opacity="0.18"/><circle cx="40" cy="44" r="5" fill="#FBBF24"/>
+<text x="62" y="52" class="t">Kbiz Business Site</text>
+<text x="412" y="50" text-anchor="end" class="a">↗</text>
+<text x="28" y="92" class="d">Multi-page business website with a live name,</text><text x="28" y="114" class="d">logo and colour customizer.</text>
+<rect x="28" y="168" width="50" height="26" rx="13" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.55"/><text x="53.0" y="186" text-anchor="middle" class="p" fill="#FBBF24">HTML</text><rect x="86" y="168" width="42" height="26" rx="13" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.55"/><text x="107.0" y="186" text-anchor="middle" class="p" fill="#FBBF24">CSS</text><rect x="136" y="168" width="34" height="26" rx="13" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.55"/><text x="153.0" y="186" text-anchor="middle" class="p" fill="#FBBF24">JS</text>
+</svg>
