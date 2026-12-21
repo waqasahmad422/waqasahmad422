@@ -40,7 +40,11 @@ for (const r of u.repositories.nodes)
     const l = (langs[e.node.name] ??= { size: 0, color: e.node.color || "#8B949E" });
     l.size += e.size;
   }
-const top = Object.entries(langs).sort((a, b) => b[1].size - a[1].size).slice(0, 6);
+const allSize = Object.values(langs).reduce((s, v) => s + v.size, 0) || 1;
+const top = Object.entries(langs)
+  .filter(([, v]) => v.size / allSize >= 0.005) // hide languages under 0.5%
+  .sort((a, b) => b[1].size - a[1].size)
+  .slice(0, 6);
 const total = top.reduce((s, [, v]) => s + v.size, 0) || 1;
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (ch) => `&#${ch.charCodeAt(0)};`);
