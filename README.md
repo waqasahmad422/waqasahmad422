@@ -74,6 +74,14 @@ I'm a **Full Stack Web Developer from Pakistan** who builds fast, responsive and
   <a href="https://github.com/waqasahmad422/Backend_php"><img src="./assets/cards/backend-php.svg" width="49%" alt="Backend PHP"/></a>
 </p>
 
+<p align="center">
+  <b>Live demos:</b>&nbsp;
+  <a href="https://was-shop-nu.vercel.app">WAS Shop</a> ·
+  <a href="https://waqasahmadshah.vercel.app">Portfolio</a> ·
+  <a href="https://kaleem-alpha.vercel.app">Pathologist Portfolio</a> ·
+  <a href="https://was-hazel.vercel.app/">Kbiz</a>
+</p>
+
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 📊 GitHub stats
